@@ -1,0 +1,6 @@
+{
+  "name": "VERDICT",
+  "description": "Radically honest AI career interrogator, life-path strategist, and 90-day execution companion for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
